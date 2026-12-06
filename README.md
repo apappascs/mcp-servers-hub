@@ -132,6 +132,8 @@ The list is automatically updated daily with the latest server information and G
 | **[Bing Search (@microsoft)](<https://github.com/microsoft/semanticworkbench/tree/HEAD/mcp-servers/mcp-server-bing-search>)** | Search the web using Bing services. | N/A | None |
 | **[Bing Searches Mcp (@seanivore)](<https://github.com/seanivore/bing-searches-mcp>)** | Integrates with Bing Search API to collect, parse, and analyze search data. | N/A | None |
 
+| **[Kling AI (@klingai-tech)](<https://github.com/klingai-tech/claude-plugin>)** | Official Kling AI remote OAuth 2.1 MCP server (`https://kling.ai/mcp/plugin`) for AI video generation, image creation, reusable character/product Elements, and motion control. | 10 | 2026-12-06 |
+
 ## Community
 * [Reddit r/mcp](https://www.reddit.com/r/mcp)
 * [Discord Server](https://glama.ai/mcp/discord)
