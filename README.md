@@ -132,6 +132,8 @@ The list is automatically updated daily with the latest server information and G
 | **[Bc Mcp (@vanachterjacob)](<https://github.com/vanachterjacob/BC-MCP>)** | Provides standardized development rules and real-time guidance for Business Central projects, offering rule validation, architectural suggestions, and component structure optimization for consistent coding standards and best practices. | N/A | None |
 | **[Bear (@jkawamoto)](<https://github.com/jkawamoto/mcp-bear>)** | Facilitates interaction with Bear note-taking software, allowing users to perform actions like opening notes, creating notes, and searching through Bear's X-callback-url Scheme. | N/A | None |
 
+| **[Kling AI (@klingai-tech)](<https://github.com/klingai-tech/claude-plugin>)** | Official Kling AI remote OAuth 2.1 MCP server (`https://kling.ai/mcp/plugin`) for AI video generation, image creation, reusable character/product Elements, and motion control. | 10 | 2026-12-06 |
+
 ## Community
 * [Reddit r/mcp](https://www.reddit.com/r/mcp)
 * [Discord Server](https://glama.ai/mcp/discord)
